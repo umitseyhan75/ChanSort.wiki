@@ -1,9 +1,8 @@
 [![EN](http://beham.biz/chansort/flag_en.png)](https://github.com/PredatH0r/ChanSort/wiki/Home)
 [![DE](http://beham.biz/chansort/flag_de.png)](https://github.com/PredatH0r/ChanSort/wiki/Home-(de))
 
-# asd
-## asdf
-### asdfg
+sadasdadas
+---
 
 How does it work?
 ---
